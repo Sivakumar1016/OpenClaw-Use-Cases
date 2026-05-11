@@ -27,7 +27,7 @@ Solving the bottleneck of OpenClaw adaptation: Not ~~skills~~, but finding **way
 |------|-------------|
 | [Daily Reddit Digest](usecases/daily-reddit-digest.md) | Summarize a curated digest of your favourite subreddits, based on your preferences. |
 | [Daily YouTube Digest](usecases/daily-youtube-digest.md) | Get daily summaries of new videos from your favorite channels — never miss content from creators you follow. |
-| [X Account Analysis](usecases/x-account-analysis.md) | Get a qualitative analysis of your X account.|
+| [X Account Analysis](usecases/x-account-analysis.md) | Analyze an X account with Bird or TweetClaw for tweet search, replies, follower export, and content-quality review.|
 
 ## Creative & Building
 
